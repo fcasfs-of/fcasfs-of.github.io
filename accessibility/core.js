@@ -1616,7 +1616,7 @@ var Keyboard_Vk=null;
         trigger.onclick = toggleModal;
 
 		trigger_ares.appendChild(trigger);
-		SmartChatAI(trigger_ares, false, config.lang);
+		//SmartChatAI(trigger_ares, false, config.lang);
 		
         document.body.appendChild(trigger_ares);
 
@@ -1680,7 +1680,7 @@ var Keyboard_Vk=null;
             ${summary_accAdd(config.menu, `<div class="fs-acc-grid full">
                 <div class="fs-acc-item" data-key="lupa" onclick="fs_accessibility.update('lupa')">${icons.lupa} ${lang.lupa}</div>
                 <div class="fs-acc-item" data-key="speech" onclick="fs_accessibility.update('speech')">${icons.voice} ${lang.textToSpeech}</div>
-                <div class="fs-acc-item" data-key="libras" onclick="fs_accessibility.update('libras')">${icons.libra} ${lang.textToLibra}</div>
+
                 <div class="fs-acc-item" data-key="legendas" onclick="fs_accessibility.update('legendas')">${icons.legenda} ${lang.legenda}</div>
                 <div class="fs-acc-item" data-key="teclado" onclick="fs_accessibility.update('teclado')">${icons.keyB} ${lang.keyB}</div>
 	            <div class="fs-acc-item" data-key="virtualteclado" onclick="fs_accessibility.update('virtualteclado')">${icons.virtualk} ${lang.virtualk}</div>
@@ -1690,7 +1690,7 @@ var Keyboard_Vk=null;
             <div style="padding: 8px 20px;    margin-top: 4px;">
                 <button class="fs-acc-item" style="width: 100%" onclick="fs_accessibility.reset()"> ${icons.reset} ${lang.reset} </button>
             </div>  <br/>  <br/> 
-        `;
+        `;//<div class="fs-acc-item" data-key="libras" onclick="fs_accessibility.update('libras')">${icons.libra} ${lang.textToLibra}</div>
         document.body.appendChild(modal);
 
 		if(config.status==true){  var obj_osd = FToast.constructor();          if(obj_osd){   document.getElementById("fs_acc_modal").appendChild(obj_osd);   }    }
