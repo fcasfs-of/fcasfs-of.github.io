@@ -1531,7 +1531,7 @@ var Keyboard_Vk=null;
                 .js-divider { gap: 8px; }
             }
 			
-            .fs-acc-area { position: fixed; bottom: 20px; ${config.position}: 20px;  z-index: 9999;  display: grid;   padding: 8px;    width: 60%;    height: 80px;       align-content: center;   align-items: center;    justify-content: start;  grid-auto-flow: column;   overflow: auto;  transition: transform 0.3s; }
+            .fs-acc-area { position: fixed; bottom: 20px; ${config.position}: 20px;  z-index: 9999;  display: grid;   padding: 8px;    width: 60%;    height: 80px;         gap: 8px;      align-content: center;   align-items: center;    justify-content: start;  grid-auto-flow: column;   overflow: auto;  transition: transform 0.3s; }
 
 			.fs-acc-stu {  }
 			
