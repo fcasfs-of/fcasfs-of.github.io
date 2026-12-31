@@ -14,7 +14,8 @@ const fs_subdomains_pp = [
     {
      name: "",
      links: [
-       { title: "DevForge", url: "/DevForge/" }
+       { title: "DevForge", url: "/DevForge/" },
+       { title: "DEV_JS", url: "/dev_js/" }
       ]
     },   {
      name: "01",
